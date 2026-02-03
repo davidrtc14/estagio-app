@@ -1,0 +1,128 @@
+.container {
+  margin-top: 150px;
+}
+
+.content {
+  text-align: center;
+  width: 100%;
+  flex-grow: 1;
+}
+
+.inputContainer {
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.inputContainer label {
+  font-weight: bold;
+  font-size: 1.4rem;
+  width: 120px;
+}
+
+.inputContainer input {
+  width: 300px;
+  height: 30px;
+  background-color: white;
+  border: 1px solid rgba(0, 0, 0, 0.459);
+}
+
+.contentContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+form button {
+  margin: 15px;
+  width: 200px;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.336);
+  background-color: hsl(213, 86%, 14%);
+  color: white;
+  font-weight: bold;
+}
+
+.pfpContainer {
+  width: 250px;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.pfpContainer:hover {
+  border: 1px solid rgba(0, 0, 0, 0.192);
+  background-color: rgba(0, 0, 0, 0.041);
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.pfp {
+  margin: 30px;
+  background-color: hsl(213, 86%, 14%);
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.274);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.pfp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.exitBtnDiv{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 70px;
+}
+
+.exitBtn{
+  margin: 15px;
+  width: 130px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.336);
+  background-color: hsl(213, 86%, 14%);
+  color: white;
+  font-weight: bold;
+}
+
+
+@media (max-width: 900px) {
+  .container{
+    margin-top: 0px;
+  }
+
+  .inputContainer label{
+    width: 50px;
+    font-size: 0.9rem;
+  }
+
+  .inputContainer input{
+    width: 170px;
+  }
+
+}

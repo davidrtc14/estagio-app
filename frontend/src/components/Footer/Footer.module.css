@@ -1,0 +1,521 @@
+.footerContainer {
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(213, 86%, 14%);
+  color: white;
+  width: 100%;
+  height: 130px;
+  margin: 0;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.384);
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.footerContent {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0px;
+  height: 100%;
+}
+
+.footerLinks {
+  width: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footerLinks h1 {
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+}
+
+.mainContent {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.moreContent {
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+}
+
+.moreContent h1 {
+  margin: 0;
+}
+
+.location {
+  margin-top: 10px;
+}
+
+@media (max-width: 450px) {
+  .footerContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(213, 86%, 14%);
+    color: white;
+    width: 100%;
+    height: 80px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, 0.384);
+    overflow: hidden;
+    font-size: 0.6rem;
+  }
+
+  .footerLinks h1 {
+    font-size: 0.8rem;
+    text-align: left;
+    margin: 0;
+    margin-top: 0px;
+    margin-bottom: 5px;
+  }
+
+  .footerLinks {
+    width: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -30px;
+  }
+
+  .footerLinks ul {
+    margin: 0;
+  }
+
+  .footerLinks li {
+    font-size: 0.5rem;
+    margin: 0;
+  }
+
+  .mainContent {
+    font-size: 0.3rem;
+  }
+
+  .mainContent h1 {
+    font-size: 0.6rem;
+  }
+
+  .mainContent a {
+    font-weight: bold;
+  }
+
+  .moreContent {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    width: 120px;
+    height: 100%;
+  }
+
+  .moreContent h1 {
+    font-size: 0.7rem;
+    margin: 0;
+    margin-top: 4px;
+    margin-bottom: 5px;
+  }
+
+  .moreContent ul {
+    margin: 0;
+    margin-left: -20px;
+  }
+
+  .moreContent li {
+    margin: 0;
+    font-size: 0.4rem;
+    text-align: left;
+  }
+
+  a {
+    text-decoration: none;
+    color: white;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+
+@media (min-width: 451px) and (max-width: 599px){
+  .footerContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(213, 86%, 14%);
+    color: white;
+    width: 100%;
+    height: 80px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, 0.384);
+    overflow: hidden;
+    font-size: 0.6rem;
+  }
+
+  .footerLinks h1 {
+    font-size: 0.8rem;
+    text-align: left;
+    margin: 0;
+    margin-top: 0px;
+    margin-bottom: 5px;
+  }
+
+  .footerLinks {
+    width: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -30px;
+  }
+
+  .footerLinks ul {
+    margin: 0;
+  }
+
+  .footerLinks li {
+    font-size: 0.5rem;
+    margin: 0;
+  }
+
+  .mainContent {
+    font-size: 0.3rem;
+  }
+
+  .mainContent h1 {
+    font-size: 0.7rem;
+  }
+
+  .mainContent a {
+    font-weight: bold;
+    font-size: 0.4rem;
+  }
+
+  .moreContent {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    width: 120px;
+    height: 100%;
+  }
+
+  .moreContent h1 {
+    font-size: 0.9rem;
+    margin: 0;
+    margin-top: 4px;
+    margin-bottom: 5px;
+  }
+
+  .moreContent ul {
+    margin: 0;
+    margin-left: -20px;
+  }
+
+  .moreContent li {
+    margin: 0;
+    font-size: 0.4rem;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  a {
+    text-decoration: none;
+    color: white;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+
+@media (min-width: 600px) and (max-width: 700px){
+  .footerContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(213, 86%, 14%);
+    color: white;
+    width: 100%;
+    height: 120px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, 0.384);
+    overflow: hidden;
+    font-size: 0.6rem;
+  }
+
+  .footerLinks h1 {
+    font-size: 1rem;
+    text-align: left;
+    margin: 0;
+    margin-top: 0px;
+    margin-bottom: 5px;
+  }
+
+  .footerLinks {
+    width: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -30px;
+  }
+
+  .footerLinks ul {
+    margin: 0;
+  }
+
+  .footerLinks li {
+    font-size: 0.6rem;
+    margin: 0;
+  }
+
+  .mainContent {
+    font-size: 0.3rem;
+  }
+
+  .mainContent h1 {
+    font-size: 0.9rem;
+  }
+
+  .mainContent a {
+    font-weight: bold;
+    font-size: 0.6rem;
+  }
+
+  .moreContent {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    width: 120px;
+    height: 100%;
+  }
+
+  .moreContent h1 {
+    font-size: 1rem;
+    margin: 0;
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+
+  .moreContent ul {
+    margin: 0;
+    margin-left: -20px;
+  }
+
+  .moreContent li {
+    margin: 0;
+    font-size: 0.5rem;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  a {
+    text-decoration: none;
+    color: white;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+
+@media (min-width: 701px) and (max-width: 1000px){
+  .footerContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(213, 86%, 14%);
+    color: white;
+    width: 100%;
+    height: 130px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, 0.384);
+    overflow: hidden;
+    font-size: 0.6rem;
+  }
+
+  .footerLinks h1 {
+    font-size: 1.3rem;
+    text-align: left;
+    margin: 0;
+    margin-top: 0px;
+    margin-bottom: 5px;
+  }
+
+  .footerLinks {
+    width: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -30px;
+  }
+
+  .footerLinks ul {
+    margin: 0;
+    margin-left: 10px;
+  }
+
+  .footerLinks li {
+    font-size: 0.7rem;
+    margin: 0;
+  }
+
+  .mainContent {
+    font-size: 0.5rem;
+  }
+
+  .mainContent h1 {
+    font-size: 1.2rem;
+  }
+
+  .mainContent a {
+    font-weight: bold;
+    font-size: 0.8rem;
+  }
+
+  .moreContent {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    width: 120px;
+    height: 100%;
+  }
+
+  .moreContent h1 {
+    font-size: 1.3rem;
+    margin: 0;
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+
+  .moreContent ul {
+    margin: 0;
+    margin-left: -50px;
+  }
+
+  .moreContent li {
+    margin: 0;
+    font-size: 0.6rem;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  a {
+    text-decoration: none;
+    color: white;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+
+
+@media (min-width: 1001px) and (max-width: 1600px){
+  .footerContainer {
+    display: flex;
+    flex-direction: column;
+    background-color: hsl(213, 86%, 14%);
+    color: white;
+    width: 100%;
+    height: 130px;
+    margin: 0;
+    padding: 0;
+    border: 1px solid rgba(0, 0, 0, 0.384);
+    overflow: hidden;
+    font-size: 0.6rem;
+  }
+
+  .footerLinks h1 {
+    font-size: 1.3rem;
+    text-align: left;
+    margin: 0;
+    margin-top: 0px;
+    margin-bottom: 5px;
+  }
+
+  .footerLinks {
+    width: 105px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -30px;
+  }
+
+  .footerLinks ul {
+    margin: 0;
+    margin-left: 10px;
+  }
+
+  .footerLinks li {
+    font-size: 0.7rem;
+    margin: 0;
+  }
+
+  .mainContent {
+    font-size: 0.5rem;
+  }
+
+  .mainContent h1 {
+    font-size: 1.2rem;
+  }
+
+  .mainContent a {
+    font-weight: bold;
+    font-size: 0.8rem;
+  }
+
+  .moreContent {
+    display: flex;
+    align-items: left;
+    justify-content: left;
+    width: 120px;
+    height: 100%;
+  }
+
+  .moreContent h1 {
+    font-size: 1.3rem;
+    margin: 0;
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+
+  .moreContent ul {
+    margin: 0;
+    margin-left: -50px;
+  }
+
+  .moreContent li {
+    margin: 0;
+    font-size: 0.6rem;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  a {
+    text-decoration: none;
+    color: white;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+}
+

@@ -1,0 +1,46 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.card {
+  width: 100%;
+  max-width: 1000px;
+  min-height: 750px;
+  border: 1px solid rgba(0, 0, 0, 0.281);
+  border-radius: 15px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+@media (max-width: 750px) {
+    .card{
+        margin-top: 300px;
+        min-height: 500px;
+    }
+
+    .card h1{
+      font-size: 1.5rem;
+    }
+}
+
+@media (min-width: 751px) and (max-width: 900px) {
+    .card{
+        margin-top: 150px;
+        min-height: 600px;
+    }
+
+    .card h1{
+      font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 1920px) {
+  .card {
+    width: 83%;
+  }
+}

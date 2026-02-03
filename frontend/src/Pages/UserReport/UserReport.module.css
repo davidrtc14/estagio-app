@@ -1,0 +1,90 @@
+.main_container {
+  margin-top: 150px;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.reportContent {
+  background-color: hsla(0, 2%, 42%, 0.068);
+  margin: 10px 80px;
+  border: 1px solid rgba(0, 0, 0, 0.178);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.reportList {
+  display: flex;
+  justify-content: center;
+  text-align: left;
+  width: 80%;
+  font-size: 1.5rem;
+}
+
+.buttonsContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.buttons {
+  margin: 15px;
+  width: 200px;
+  height: 40px;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.336);
+  background-color: hsl(213, 86%, 14%);
+  color: white;
+  font-weight: bold;
+}
+
+.buttonsContainer button:disabled {
+  cursor: not-allowed;
+  background-color: hsla(210, 86%, 14%, 0.808);
+}
+
+.buttons:hover {
+  cursor: pointer;
+  background-color: hsla(212, 86%, 14%, 0.795);
+}
+
+.returnBtn {
+  margin: 15px;
+  width: 140px;
+  height: 35px;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.336);
+  background-color: hsl(213, 86%, 14%);
+  color: white;
+  font-weight: bold;
+}
+
+.returnBtn:hover {
+  cursor: pointer;
+  background-color: hsla(212, 86%, 14%, 0.795);
+}
+
+@media (max-width: 750px) {
+  .main_container {
+    margin-top: -100px;
+    text-align: center;
+    flex-grow: 1;
+  }
+
+  .reportsContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .reportContent {
+    width: 80%;
+  }
+
+  .reportList {
+    font-size: 1rem;
+  }
+}

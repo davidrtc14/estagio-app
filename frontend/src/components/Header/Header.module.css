@@ -1,0 +1,288 @@
+.header-container {
+  display: flex;
+  background-color: hsl(213, 86%, 14%);
+  color: white;
+  width: 100%;
+  min-width: 100vw;
+  max-width: 100vw;
+  min-height: 150px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: row;
+  width: 70%;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 10px;
+}
+
+.link {
+  text-decoration: none;
+  color: white;
+}
+
+.user-container {
+  display: flex;
+  align-items: center;
+  width: 250px;
+  height: 150px;
+  position: fixed;
+  right: 0;
+}
+
+.user-content {
+  display: flex;
+  align-items: center;
+  justify-content: right;
+  margin-right: 10px;
+  width: 100%;
+  height: 75px;
+}
+
+.user-pfp {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  min-height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.user-pfp:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+.user-pfp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.user-info {
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-size: 8px;
+  margin: 10px;
+  text-align: center;
+}
+
+.user-info h1,
+p {
+  margin: 0px;
+}
+
+.user-info p {
+  font-size: 0.8rem;
+}
+
+.user-info:hover {
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.header-container img {
+  width: 100px;
+}
+
+@media (max-width: 360px) {
+  .header-container {
+    min-height: 95px;
+  }
+
+  .header-content {
+    width: 65%;
+    font-size: 0.33rem;
+    gap: 8px;
+  }
+
+  .header-content img {
+    width: 32px;
+  }
+
+  .user-container {
+    width: 35%;
+    height: 95px;
+  }
+
+  .user-pfp {
+    margin-left: 12px;
+    width: 30px;
+    height: 30px;
+    min-height: 30px;
+    min-width: 30px;
+  }
+
+  .user-info {
+    font-size: 0.32rem;
+    text-align: center;
+  }
+}
+
+@media ((min-width: 361px) and (max-width: 400px)) {
+  .header-container {
+    min-height: 100px;
+  }
+
+  .header-content {
+    width: 65%;
+    font-size: 0.35rem;
+    gap: 10px;
+  }
+
+  .header-content img {
+    width: 35px;
+  }
+
+  .user-container {
+    width: 35%;
+    height: 100px;
+  }
+
+  .user-pfp {
+    margin-left: 15px;
+    width: 33px;
+    height: 33px;
+    min-width: 33px;
+    min-height: 33px;
+  }
+
+  .user-info {
+    font-size: 0.33rem;
+    text-align: center;
+  }
+}
+
+@media ((min-width: 401px) and (max-width: 499px)){
+    .header-container {
+    min-height: 100px;
+  }
+
+  .header-content {
+    width: 65%;
+    font-size: 0.44rem;
+    gap: 10px;
+  }
+
+  .header-content img {
+    width: 35px;
+  }
+
+  .user-container {
+    width: 35%;
+    height: 100px;
+  }
+
+  .user-pfp {
+    margin-left: 15px;
+    width: 33px;
+    height: 33px;
+    min-width: 33px;
+    min-height: 33px;
+  }
+
+  .user-info {
+    font-size: 0.44rem;
+    text-align: center;
+  }
+}
+
+@media ( (min-width: 500px) and (max-width: 768px)) {
+  .header-container {
+    min-height: 120px;
+  }
+
+  .header-content {
+    width: 70%;
+    font-size: 0.5rem;
+    gap: 14px;
+  }
+
+  .header-content img {
+    width: 45px;
+  }
+
+  .user-container {
+    width: 30%;
+    height: 120px;
+  }
+
+  .user-pfp {
+    margin-left: 20px;
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+  }
+
+  .user-info {
+    font-size: 0.45rem;
+  }
+}
+
+@media ((min-width: 769px) and (max-width: 1279px)) {
+  .header-container {
+    min-height: 140px;
+  }
+
+  .header-content {
+    width: 72%;
+    font-size: 0.65rem;
+    gap: 18px;
+  }
+
+  .header-content img {
+    width: 60px;
+    margin-right: 15px;
+  }
+
+  .user-container {
+    width: 28%;
+    height: 140px;
+  }
+
+  .user-pfp {
+    margin-left: 20px;
+  }
+
+  .user-info {
+    font-size: 0.6rem;
+  }
+}
+
+@media ((min-width: 1280px) and (max-width: 1919px)) {
+  .header-container {
+    min-height: 160px;
+  }
+
+  .header-content {
+    width: 75%;
+    font-size: 0.8rem;
+    gap: 22px;
+  }
+
+  .header-content img {
+    width: 65px;
+  }
+
+  .user-container {
+    width: 25%;
+    height: 160px;
+  }
+
+  .user-info {
+    font-size: 0.75rem;
+  }
+}

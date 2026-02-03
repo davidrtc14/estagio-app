@@ -1,0 +1,278 @@
+.homeContainer {
+  margin-top: 150px;
+  text-align: center;
+  flex-grow: 1;
+}
+
+.content {
+  text-align: center;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.horizontal-line {
+  width: 80%;
+  border: 1px solid rgba(0, 0, 0, 0.432);
+}
+
+.linkBtn {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+
+.hideItem {
+  display: none;
+}
+
+.filterDiv {
+  position: absolute;
+  top: 200px;
+  right: 10px;
+}
+
+.filterDiv:hover {
+  cursor: pointer;
+}
+
+.filterImg {
+  width: 50px;
+}
+
+.filterContainer {
+  width: 400px;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgba(0, 0, 0, 0.288);
+  border-radius: 20px;
+}
+
+.filterContainer:hover {
+  cursor: auto;
+}
+
+.filterTitle {
+  background-color: hsl(213, 86%, 14%);
+  border-radius: 20px 20px 0px 0px;
+  width: 100%;
+}
+
+.filterTitle h1 {
+  color: white;
+  font-weight: bold;
+  font-size: 1.8rem;
+  margin: 0px 0px 10px;
+}
+
+.filterContent {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.filterLabel {
+  display: flex;
+  justify-content: center;
+  width: 400px;
+}
+
+.buttonsDiv {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+}
+
+.filterLabel button {
+  background-color: hsl(213, 86%, 14%);
+  color: white;
+  width: 125px;
+  height: 30px;
+  margin: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border: 1px solid rgba(0, 0, 0, 0.212);
+  border-radius: 7px;
+}
+
+.filterLabel label {
+  width: 70px;
+  font-weight: bold;
+}
+
+.filterLabel select {
+  width: 300px;
+}
+
+.filterLabel input {
+  width: 293px;
+}
+
+.filterBtn:disabled {
+  background-color: hsla(212, 86%, 14%, 0.74);
+  cursor: not-allowed;
+}
+
+.filterExitBtn {
+  position: absolute;
+  right: 10px;
+  top: 3px;
+}
+
+.filterExitBtn img {
+  width: 30px;
+}
+
+@media (max-width: 768px) {
+  .homeContainer {
+    margin-top: 0px;
+  }
+
+  .filterDiv {
+    min-width: 50px;
+    max-width: 100%;
+    position: relative;
+    top: 130px;
+    right: 10px;
+    z-index: 3;
+    overflow: hidden;
+    margin-bottom: -100px;
+  }
+
+  .filterImg {
+    display: flex;
+    margin-left: 15px;
+  }
+
+  .filterContainer {
+    position: relative;
+    width: 280px;
+    margin-left: 30px;
+  }
+
+  .filterLabel {
+    width: 100%;
+  }
+
+  .filterLabel select {
+    width: 200px;
+  }
+
+  .filterLabel input {
+    width: 193px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 900px) {
+  .homeContainer {
+    margin-top: 0px;
+  }
+
+  .filterDiv {
+    min-width: 50px;
+    max-width: 100%;
+    position: relative;
+    top: 150px;
+    right: 10px;
+    z-index: 3;
+    overflow: hidden;
+    margin-bottom: 10px;
+  }
+
+  .filterImg {
+    display: flex;
+    margin-left: 15px;
+  }
+
+  .filterContainer {
+    position: relative;
+    width: 320px;
+    margin-left: 30px;
+  }
+
+  .filterLabel {
+    width: 100%;
+  }
+
+  .filterLabel select {
+    width: 200px;
+  }
+
+  .filterLabel input {
+    width: 193px;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1700px) {
+  .homeContainer {
+    margin-top: 30px;
+  }
+
+  .filterDiv {
+    position: relative;
+    top: 150px;
+    right: 10px;
+    z-index: 3;
+    overflow: hidden;
+    margin-bottom: 100px;
+  }
+
+  .filterImg {
+    display: flex;
+    margin-left: 15px;
+  }
+
+  .filterContainer {
+    position: relative;
+    width: 320px;
+    margin-left: 30px;
+  }
+
+  .filterLabel {
+    width: 100%;
+  }
+
+  .filterLabel select {
+    width: 200px;
+  }
+
+  .filterLabel input {
+    width: 193px;
+  }
+}
+
+@media (min-width: 1701px) and (max-width: 1850px){
+    .homeContainer {
+    margin-top: 150px;
+  }
+
+  .filterDiv {
+    position: absolute;
+    top: 180px;
+    right: 10px;
+    z-index: 3;
+    overflow: hidden;
+    margin-bottom: 100px;
+  }
+
+  .filterImg {
+    display: flex;
+    margin-left: 15px;
+  }
+
+  .filterContainer {
+    position: relative;
+    width: 320px;
+    margin-left: 30px;
+  }
+
+  .filterLabel {
+    width: 100%;
+  }
+
+  .filterLabel select {
+    width: 200px;
+  }
+
+  .filterLabel input {
+    width: 193px;
+  }
+}

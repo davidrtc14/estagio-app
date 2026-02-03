@@ -1,0 +1,114 @@
+.container{
+    margin-top: 150px;
+}
+
+.content{
+    text-align: center;
+    width: 100%;
+    flex-grow: 1;
+}
+
+.content hr{
+    width: 80%;
+    border: 1px solid rgba(0, 0, 0, 0.432);
+}
+
+.requestForm label{
+    width: 150px;
+    font-size: 1.6rem;
+    margin-right: 30px;
+    font-weight: bold;
+}
+
+.requestForm input{
+    width: 300px;
+    height: 30px;
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.459);
+}
+
+.requestForm{
+    margin-top: 40px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.requestInput{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    overflow: hidden;
+}
+
+.requestInput select{
+    width: 300px;
+    height: 35px;
+    background-color: white;
+    border: 1px solid rgba(0, 0, 0, 0.459);
+}
+
+.requestForm button{
+    margin: 15px;
+    width: 200px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.336);
+    background-color: hsl(213, 86%, 14%);
+    color: white;
+    font-weight: bold;
+}
+
+.requestForm button:disabled{
+    background-color: hsla(212, 86%, 14%, 0.74);
+    cursor:not-allowed;
+}
+
+@media (max-width: 500px) {
+    .container{
+        margin-top: -70px;
+    }
+
+    .requestForm label {
+        width: 80px;
+        font-size: 1rem;
+        font-weight: bold;
+        margin-left: 10px;
+    }
+
+    .requestForm input{
+        width: 150px;
+        font-size: 0.6rem;
+    }
+
+    .requestForm select {
+        width: 150px;
+        font-size: 0.6rem;
+    }
+}
+
+@media (min-width: 501px) and (max-width: 902px) {
+    .container{
+        margin-top: -70px;
+    }
+
+    .requestForm label {
+        width: 90px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        margin-left: 10px;
+    }
+
+    .requestForm input{
+        width: 200px;
+        font-size: 0.6rem;
+    }
+
+    .requestForm select {
+        width: 200px;
+        font-size: 0.6rem;
+    }
+}
